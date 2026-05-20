@@ -1,0 +1,52 @@
+body{background-color: rgb(3, 110, 75);}
+h1,li {color: rgb(16, 17, 15);
+        font-size: x-large;
+}
+
+nav{
+    background-color: rgb(179, 116, 41);
+    padding: 10px 20px;
+}
+nav a{
+    text-decoration: rgb(87, 67, 67);
+    padding-left: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    font-size: larger;
+    color: rgb(44, 34, 34);
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+th{
+    background-color: rgb(83, 47, 4);
+    color: rgb(4, 62, 128);
+    padding: 10px;
+}
+td{
+    padding: 10px;
+}
+
+th{
+    font-size: 30px;
+}
+p{color:rgb(12, 1, 1) ;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
